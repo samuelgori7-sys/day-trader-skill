@@ -1,0 +1,6 @@
+{
+  "paper": true,
+  "pdt_guard": true,
+  "budget": 200,
+  "max_loss_per_trade_usd": 2
+}

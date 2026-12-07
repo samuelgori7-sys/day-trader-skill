@@ -1,0 +1,6 @@
+data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,importo_usd,perdita_max_usd,timemachine_R_medio,stato,id_ordine_alpaca,note
+2026-12-07 10:39,DOCU,buy bracket limit,"ORB 9:50 + breakout 20g/ritorno sopra media 20g; utili Q3 sopra le stime",2,91.69,89.85,95.37,183.38,3.68,+0.136,inviato,81c2557f-25f8-4605-b914-d3978263d82c,"paper; risk PASS; inviato con autorizzazione generale dell'utente (nessun yes per singolo ordine)"
+2026-12-07 10:39,S,buy bracket limit,"ORB 10:05 + breakout 20g",7,32.82,32.16,34.14,229.74,4.62,+0.117,inviato,51e66614-fbc8-4396-9f18-df923709e5c0,"paper; risk PASS; inviato con autorizzazione generale dell'utente (nessun yes per singolo ordine)"
+2026-12-07 10:39,OMC,buy bracket limit,"ORB 9:50 + breakout 20g",2,95.23,93.32,99.05,190.46,3.82,+0.068,inviato,ae977928-a606-469a-b88c-0525dc7e4bdd,"paper; risk PASS; inviato con autorizzazione generale dell'utente (nessun yes per singolo ordine)"
+2026-12-07 10:39,CELH,scartato,"ORB 9:55 + breakout 20g",,,,,,,-0.067,non inviato,,"valore atteso negativo al time machine"
+2026-12-07 10:39,OKE,scartato,"ORB 9:55 + breakout 20g",,,,,,,-0.100,non inviato,,"valore atteso negativo al time machine"

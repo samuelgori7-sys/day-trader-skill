@@ -10,3 +10,7 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-07 13:09,MBGL,buy bracket limit,"forte nel pomeriggio (+2.5%, vicino al massimo del giorno); miglior valore atteso al time machine",16,24.90,24.50,25.45,398.40,6.56,+0.45,eseguito a 24.90 (costo 398.40 $),f13f06df-ce08-4e2b-8713-b02581a78fc0,"regole nuove: max 400 $ per ordine, max 10 $ di perdita; risk PASS"
 2026-12-07 13:09,BAH,buy bracket limit,"forte nel pomeriggio (+3.8%, notizia di rialzo); valore atteso positivo al time machine",3,106.42,105.88,106.96,319.26,1.62,+0.26,in attesa di esecuzione,50b49179-40c2-460b-a961-7fe2d5b4be5a,"stop 0.5%, target 1R; risk PASS"
 2026-12-07 13:09,COIN,scartato,"+7.9% al massimo del giorno",,,,,,,-0.17,non inviato,,"valore atteso negativo al time machine"
+2026-12-07 14:26,BAH,sell take profit,"take profit 1R raggiunto",3,106.96,,,320.88,,,eseguito: risultato +1.74 $ (comprato a 106.38),462a5a5d-5b2d-4581-9470-1bce75e116fb,
+2026-12-07 15:48,MBGL,sell market (chiusura fine giornata),"flat by 15:55: niente posizioni overnight",16,24.97,,,399.52,,,eseguito: risultato +1.12 $,f8d7652e-162f-4592-9a97-8fe7f84c1a99,
+2026-12-07 15:48,OMC,sell market (chiusura fine giornata),"flat by 15:55: niente posizioni overnight",2,94.70,,,189.40,,,eseguito: risultato -0.96 $,99981441-c07d-475e-81b8-4f597d7fb3a3,
+2026-12-07 15:48,TOTALE,,"5 operazioni: 2 in guadagno (BAH, MBGL), 3 in perdita (DOCU, S, OMC)",,,,,,,,risultato giornata -1.72 $ (capitale 1000 -> 998.28 $),,"nessuna posizione aperta a fine giornata"

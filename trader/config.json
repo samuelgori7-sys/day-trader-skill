@@ -2,8 +2,8 @@
   "paper": true,
   "pdt_guard": true,
   "budget": 1000,
-  "max_loss_per_trade_usd": 5,
-  "max_order_usd": 250,
-  "max_trades_per_day": 3,
-  "min_reward_risk": 2.0
+  "max_loss_per_trade_usd": 10,
+  "max_order_usd": 400,
+  "max_trades_per_day": 6,
+  "min_reward_risk": 1.0
 }

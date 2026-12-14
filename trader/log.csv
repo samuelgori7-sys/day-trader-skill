@@ -14,3 +14,8 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-07 15:48,MBGL,sell market (chiusura fine giornata),"flat by 15:55: niente posizioni overnight",16,24.97,,,399.52,,,eseguito: risultato +1.12 $,f8d7652e-162f-4592-9a97-8fe7f84c1a99,
 2026-12-07 15:48,OMC,sell market (chiusura fine giornata),"flat by 15:55: niente posizioni overnight",2,94.70,,,189.40,,,eseguito: risultato -0.96 $,99981441-c07d-475e-81b8-4f597d7fb3a3,
 2026-12-07 15:48,TOTALE,,"5 operazioni: 2 in guadagno (BAH, MBGL), 3 in perdita (DOCU, S, OMC)",,,,,,,,risultato giornata -1.72 $ (capitale 1000 -> 998.28 $),,"nessuna posizione aperta a fine giornata"
+2026-12-14 10:03,BSX,buy bracket limit,"ORB 9:50 sopra il range (44.73), ripresa sopra media 20g, +2.9%; nessuna notizia negativa; miglior combinazione time machine: stop -2%, target 2R",8,45.25,44.30,47.03,362.00,7.60,+0.047,parzialmente eseguito (1 di 8 a 45.20),fc00a59d-df19-4e96-a8bc-0765954ffaea,"paper; risk PASS; inviato con autorizzazione generale dell'utente"
+2026-12-14 10:03,RKT,scartato,"bull flag; time machine +0.66 $",,,,,,,+0.083,non inviato,,"ricaduto sotto il massimo del range di apertura (15.78 < 15.87)"
+2026-12-14 10:03,SNAP,scartato,"ripresa media 20g; time machine +0.41 $",,,,,,,+0.192,non inviato,,"ricaduto sotto il massimo del range di apertura (5.58 < 5.61)"
+2026-12-14 10:03,RBLX,scartato,"breakout 20g; time machine +0.34 $",,,,,,,+0.046,non inviato,,"ricaduto sotto il massimo del range di apertura (73.24 < 73.83)"
+2026-12-14 10:03,"AAL AGNC CDE SHOP SKHY HBAN PBR",scartati,"ORB 9:50",,,,,,,,non inviati,,"valore atteso negativo al time machine per ogni stop/target"

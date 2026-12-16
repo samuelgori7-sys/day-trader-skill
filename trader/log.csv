@@ -33,3 +33,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-16 10:58,BMY,buy bracket limit (seconda scansione),"ORB tardivo 10:25 sopra il range (53.09); notizie neutre/positive (dividendo aumentato); time machine: stop -1.5%, target 1R",9,53.34,52.50,54.10,480.08,7.56,+0.109,eseguito a 53.34 (costo 480.08 $),bb2ed81c-b18b-4580-8ea3-fd2a4430c4a2,"paper; risk PASS; inviato con autorizzazione generale dell'utente"
 2026-12-16 10:58,BSX,scartato,"ORB tardivo 10:25; time machine +0.64 $",,,,,,,+0.064,non inviato,,"già ricaduto sotto il massimo del range (45.22 < 45.28)"
 2026-12-16 10:58,"HBAN HAL ARCC",scartati,"ORB tardivi 10:25-10:45, ipervenduti",,,,,,,,non inviati,,"valore atteso negativo al time machine"
+2026-12-16 15:48,BMY,sell market (chiusura fine giornata),"flat by 15:55; salito fino a 53.64 nel pomeriggio, target 54.10 non raggiunto, poi ritracciato",9,53.40,,,480.60,,,eseguito: risultato +0.52 $,939b2333-4527-4d7d-9e8f-1532c0f5a73d,
+2026-12-16 15:48,TOTALE,,"1 operazione: 1 in guadagno (BMY)",,,,,,,,risultato giornata +0.52 $ (capitale 1005.73 -> 1006.25 $; da inizio +6.25 $),,"nessuna posizione aperta a fine giornata"

@@ -28,3 +28,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-15 15:48,RBLX,sell market (chiusura fine giornata),"flat by 15:55; salito a +2% ma target 73.49 non raggiunto",5,71.95,,,359.75,,,eseguito: risultato +7.05 $,90631ca9-8e6e-4af3-8d99-41f32f5e5dd4,
 2026-12-15 15:48,PCG,sell market (chiusura fine giornata),"flat by 15:55; né stop (14.46) né target (15.39) raggiunti",27,14.78,,,399.12,,,eseguito: risultato -0.48 $,a9684f03-85f4-4269-becc-a2228e4a56cb,"prezzo medio di vendita 14.7822"
 2026-12-15 15:48,TOTALE,,"2 operazioni: 1 in guadagno (RBLX), 1 in perdita (PCG)",,,,,,,,risultato giornata +6.57 $ (capitale 999.16 -> 1005.73 $; da inizio +5.73 $),,"nessuna posizione aperta a fine giornata"
+2026-12-16 09:56,NHP,scartato,"unico ORB del mattino (9:50, breakout 20g); time machine +1.57 $",,,,,,,+0.158,non inviato,,"notizia negativa: aumento di capitale (offerta di nuove azioni) annunciato ieri sera, titolo -2%; già ricaduto sotto il massimo del range (16.00 < 16.05)"
+2026-12-16 09:56,NESSUNA OPERAZIONE,,"1 solo segnale ORB su 162 titoli liquidi, scartato",,,,,,,,,,"si riprova alla seconda scansione delle 10:56"

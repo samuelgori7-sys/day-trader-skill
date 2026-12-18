@@ -48,3 +48,6 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-18 10:00,"WMB GM RIVN TTD",scartati,"valore atteso +0.07…+0.24 $",,,,,,,,non inviati,,"capitale quasi tutto impegnato (979 $ su 1.000) dopo NCLH e KMX"
 2026-12-18 10:00,"AKAM PLTR C",scartati,"ORB 9:50",,,,,,,,non inviati,,"valore atteso negativo al time machine"
 2026-12-18 10:00,"APP IBM MSFT",scartati,"ORB 9:50",,,,,,,,non inviati,,"prezzo sopra 250 $"
+2026-12-18 10:57,KMX,modifica stop/target (seconda scansione),"time machine da 10:50: piano attuale EV -0.10 $; nuovo piano EV +0.25 $ (pT 51%, pS 46%)",8,60.43,60.26,61.48,483.44,1.36,+0.052,modificato,f835d86f-cdc7-4f74-8be7-49b21fd35deb / ce9aec4b-3830-4f0b-ab30-d775d1835367,"stop 59.51→60.26, target 61.80→61.48; prezzo 60.90 (+3.80 $)"
+2026-12-18 10:57,NCLH,tenuto (seconda scansione),"time machine da 10:50: piano attuale EV +0.57 $ (pT 23%, pS 1%), già il migliore",26,19.06,18.62,19.76,495.56,,,invariato,a8708756-ee9e-4ac3-93b0-6ee0a72c4dd6,"prezzo 19.355 (+7.67 $)"
+2026-12-18 10:57,—,nessuna nuova entrata,"capitale quasi tutto investito (979 $ su 1.000)",,,,,,,,,,

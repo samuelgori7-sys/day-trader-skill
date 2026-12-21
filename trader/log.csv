@@ -54,3 +54,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-18 11:58,KMX,uscita take profit,"obiettivo raggiunto (limite 61.48)",8,60.43,60.26,61.48,483.44,,,"venduto a 61.485: +8.44 $",ce9aec4b-3830-4f0b-ab30-d775d1835367,"stop f835d86f cancellato in automatico (OCO)"
 2026-12-18 15:48,NCLH,chiusura 15:48 (niente overnight),"obiettivo 19.76 non raggiunto; gambe stop/target cancellate, vendita a mercato",26,19.06,18.62,19.76,495.56,,,"venduto a 19.62: +14.56 $",de1a1112-53c4-402c-bf24-88f84a7f8e14,"paper"
 2026-12-18 15:48,TOTALE,chiusura giornata,"2 operazioni, entrambe in guadagno (KMX +8.44, NCLH +14.56)",,,,,,,,"capitale 1023.05 → 1046.05 $ (+23.00 $; +46.05 $ da inizio)",,"nessuna posizione aperta a fine giornata"
+2026-12-21 09:56,CSBR,scartato,"unico titolo della watchlist daily (66) sopra il range di apertura alle 9:50; +147% su notizia di licenza (Ipsen, fino a 880 M$)",,,,,,,,non inviato,,"nano-cap senza storico: il time machine non può valutarlo (0 sessioni su 20 richieste); troppo rischioso"
+2026-12-21 09:56,—,nessuna entrata all'apertura,"nessun candidato valido",,,,,,,,,,"si riprova alla seconda scansione delle 11"

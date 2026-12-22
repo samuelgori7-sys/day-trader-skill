@@ -71,3 +71,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-22 09:59,"FLO SHEL",scartati,"ORB 9:50",,,,,,,,non inviati,,"valore atteso negativo al time machine"
 2026-12-22 10:57,TAC,tenuto (seconda scansione),"time machine da 10:50: piano attuale EV +1.46 $ (pT 3%, pS 3%); migliore griglia +1.59 $ non abbastanza diversa",64,15.54,15.05,16.03,994.56,,,invariato,45d0aac6-aea7-428b-b246-b8d12ec276ee,"prezzo 15.525 (-0.96 $)"
 2026-12-22 10:57,—,nessuna nuova entrata,"capitale tutto impegnato (994.56 $ su 1.000)",,,,,,,,,,
+2026-12-22 15:48,TAC,chiusura 15:48 (niente overnight),"né stop (15.05) né obiettivo (16.03) raggiunti; gambe cancellate, vendita a mercato",64,15.54,15.05,16.03,994.56,,,"venduto a 15.37: -10.88 $",4770c449-f750-4fca-b529-1182a8b16111,paper
+2026-12-22 15:48,TOTALE,chiusura giornata,"1 operazione high risk: TAC -10.88",,,,,,,,"capitale 1041.32 → 1030.44 $ (-10.88 $; +30.44 $ da inizio)",,"nessuna posizione aperta a fine giornata"

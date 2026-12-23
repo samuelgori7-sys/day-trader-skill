@@ -78,3 +78,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-23 09:58,SMCI,scartato,"ORB 9:50",,,,,,,,non inviato,,"valore atteso negativo con pT>=20%"
 2026-12-23 10:57,VZ,tenuto (seconda scansione),"time machine da 10:50: piano attuale EV +0.27 $ (positivo); la griglia migliore (+0.47 $) allargherebbe lo stop al -3%, non protegge",19,51.02,50.23,51.79,969.38,,,invariato,3d784932-8ec8-44fa-9a14-30434d6000fb,"prezzo 50.885 (-2.57 $)"
 2026-12-23 10:57,—,nessuna nuova entrata,"capitale quasi tutto impegnato (969 $ su 1.000)",,,,,,,,,,
+2026-12-23 15:48,VZ,chiusura 15:48 (niente overnight),"né stop (50.23) né obiettivo (51.79) raggiunti; gambe cancellate, vendita a mercato",19,51.02,50.23,51.79,969.38,,,"venduto a 50.95: -1.33 $",dffce349-c0c0-41eb-b757-62194decdd4a,paper
+2026-12-23 15:48,TOTALE,chiusura giornata,"1 operazione high risk: VZ -1.33",,,,,,,,"capitale 1030.44 → 1029.11 $ (-1.33 $; +29.11 $ da inizio)",,"nessuna posizione aperta a fine giornata"

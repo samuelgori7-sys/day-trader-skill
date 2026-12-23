@@ -73,3 +73,6 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-22 10:57,—,nessuna nuova entrata,"capitale tutto impegnato (994.56 $ su 1.000)",,,,,,,,,,
 2026-12-22 15:48,TAC,chiusura 15:48 (niente overnight),"né stop (15.05) né obiettivo (16.03) raggiunti; gambe cancellate, vendita a mercato",64,15.54,15.05,16.03,994.56,,,"venduto a 15.37: -10.88 $",4770c449-f750-4fca-b529-1182a8b16111,paper
 2026-12-22 15:48,TOTALE,chiusura giornata,"1 operazione high risk: TAC -10.88",,,,,,,,"capitale 1041.32 → 1030.44 $ (-10.88 $; +30.44 $ da inizio)",,"nessuna posizione aperta a fine giornata"
+2026-12-23 09:58,VZ,buy bracket limit (HIGH RISK),"ORB 9:55 sopra il range (50.88), ancora sopra adesso; nessuna notizia negativa; time machine griglia high risk con pT>=20%: stop -1.5%, target 1R, valore atteso +1.49 $ (pT 22%, pS 14%)",19,51.02,50.23,51.79,969.38,15.01,+0.101,eseguito a 51.02,3d784932-8ec8-44fa-9a14-30434d6000fb,"paper; risk PASS; inviato con autorizzazione generale (nessun yes inventato)"
+2026-12-23 09:58,AGLT,scartato,"valore atteso più alto (+5.32 $, pT 24%)",,,,,,,+0.180,non inviato,,"tornato sotto il massimo del range (16.97 < 17.23), come ieri"
+2026-12-23 09:58,SMCI,scartato,"ORB 9:50",,,,,,,,non inviato,,"valore atteso negativo con pT>=20%"

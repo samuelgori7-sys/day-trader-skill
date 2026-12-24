@@ -85,3 +85,6 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-24 09:32,"BMNR MSTR",scartati (PRIMA CANDELA),"gap +2.5% / +2.6%",,,,,,,,non inviati,,"prima candela rossa (prezzo sotto l'apertura)"
 2026-12-24 09:32,XPEV,scartato (PRIMA CANDELA),"gap +2.1%, candela verde",,,,,,,,non inviato,,"nessuna notizia che spieghi il gap; volumi minimi"
 2026-12-24 09:32,"IBIT MSTU BITO TSLL BITX",scartati (PRIMA CANDELA),"gap +2…+6%",,,,,,,,non inviati,,"ETF / ETF a leva, esclusi"
+2026-12-24 09:59,VZ,buy bracket limit (HIGH RISK),"ORB 9:55 sopra il range (51.22), ancora sopra adesso; time machine fino alle 12:45 (mezza giornata) con pT>=20%: stop -0.5%, target 2R, valore atteso +0.66 $ (pT 26%, pS 50%)",19,51.28,51.03,51.84,974.32,4.75,+0.131,eseguito a 51.28,11370c17-4763-4d5c-803f-26ed95dbb736,"paper; risk PASS; inviato con autorizzazione generale (nessun yes inventato)"
+2026-12-24 09:59,WYFI,scartato,"valore atteso +0.34 $ (pT 39%)",,,,,,,+0.031,non inviato,,"capitale tutto su VZ, che ha un valore atteso doppio"
+2026-12-24 09:59,"NVDA SMCI CRWV PLTR UUUU F",scartati,"ORB 9:50-9:55",,,,,,,,non inviati,,"valore atteso negativo al time machine"

@@ -80,3 +80,8 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-23 10:57,—,nessuna nuova entrata,"capitale quasi tutto impegnato (969 $ su 1.000)",,,,,,,,,,
 2026-12-23 15:48,VZ,chiusura 15:48 (niente overnight),"né stop (50.23) né obiettivo (51.79) raggiunti; gambe cancellate, vendita a mercato",19,51.02,50.23,51.79,969.38,,,"venduto a 50.95: -1.33 $",dffce349-c0c0-41eb-b757-62194decdd4a,paper
 2026-12-23 15:48,TOTALE,chiusura giornata,"1 operazione high risk: VZ -1.33",,,,,,,,"capitale 1030.44 → 1029.11 $ (-1.33 $; +29.11 $ da inizio)",,"nessuna posizione aperta a fine giornata"
+2026-12-24 09:32,—,nessuna scommessa (PRIMA CANDELA),"nessun titolo passa tutti i filtri; vigilia di Natale, mezza giornata e volumi bassi",,,,,,,,non inviato,,"il time machine non può valutare la prima candela"
+2026-12-24 09:32,ANT,scartato (PRIMA CANDELA),"gap +4.3%, candela verde (154.91 → 159.47)",,,,,,,,non inviato,,"spread troppo largo (158/160, 1.25% > 0.5%)"
+2026-12-24 09:32,"BMNR MSTR",scartati (PRIMA CANDELA),"gap +2.5% / +2.6%",,,,,,,,non inviati,,"prima candela rossa (prezzo sotto l'apertura)"
+2026-12-24 09:32,XPEV,scartato (PRIMA CANDELA),"gap +2.1%, candela verde",,,,,,,,non inviato,,"nessuna notizia che spieghi il gap; volumi minimi"
+2026-12-24 09:32,"IBIT MSTU BITO TSLL BITX",scartati (PRIMA CANDELA),"gap +2…+6%",,,,,,,,non inviati,,"ETF / ETF a leva, esclusi"

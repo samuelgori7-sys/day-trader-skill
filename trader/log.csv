@@ -118,3 +118,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-29 09:58,"USAR ONDS",scartati,ORB,,,,,,,,non inviati,,"valore atteso negativo (-0.10 $, -0.21 $)"
 2026-12-29 10:57,CSCO,mantenuto (seconda scansione),"time machine da 10:50: piano attuale R medio +0.153 (~+1.58 $, pT 55%, pS 28%), pari alla migliore combinazione (+1.55 $)",7,134.22,132.88,135.57,939.54,,+0.153,aperta a 134.36 (+0.95 $),91c3edd7-7f34-478b-b97a-abeaa68d80e5,nessuna modifica
 2026-12-29 10:57,-,nessuna nuova entrata,"capitale libero ~60 $ (940 $ investiti su 1.000 $)",,,,,,,,,,
+2026-12-29 15:48,CSCO,chiusura 15:48,"obiettivo 135.57 non raggiunto (massimo vicino); gambe cancellate, vendita a mercato",7,134.22,132.88,135.57,939.54,,,"venduto a 135.09: +6.09 $",c336cb11-6a4c-45bb-8e4b-4c23162f5113,paper
+2026-12-29 15:48,TOTALE,chiusura giornata,"prima candela: ONDS non eseguito (0 $); CSCO +6.09",,,,,,,,"capitale 1024.88 → 1030.97 $ (+6.09 $; +30.97 $ da inizio)",,nessuna posizione aperta

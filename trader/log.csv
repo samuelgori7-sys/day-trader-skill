@@ -129,3 +129,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-30 10:00,BB,scartato,"time machine migliore (+1.71 $)",,,,,,,+0.056,non inviato,,"non più sopra il massimo del range (14.04-14.08 contro 14.08)"
 2026-12-30 10:00,S,scartato,"time machine +1.20 $",,,,,,,+0.060,non inviato,,"tornato sotto il massimo del range (39.56 < 39.64)"
 2026-12-30 10:00,"AKAM GEN PLTR IONQ ORCL",scartati,ORB,,,,,,,,non inviati,,"valore atteso sotto +0.30 $ o negativo"
+2026-12-30 10:57,RBRK,modifica stop e target (seconda scansione),"in guadagno a 165.57 (+13.29 $); time machine da 10:50: piano attuale ~+1.57 $ (pT 46%), migliore combinazione +1.76 $ (stop 160.62, target 170.56, pT 25%, pS 20%) e protegge meglio",6,163.355,160.62,170.56,980.13,16.41,+0.059,aperta,b2b4daa3-f94d-4b1d-a88c-90606916321a / f62dfbb4-f29f-4207-986c-83cf9923458e,"stop alzato da 158.11 a 160.62 (perdita massima da 31.47 a 16.41 $); target alzato da 168.79 a 170.56"
+2026-12-30 10:57,-,nessuna nuova entrata,"capitale libero ~20 $ (980 $ investiti su 1.000 $)",,,,,,,,,,

@@ -124,3 +124,8 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-30 09:31,"BB BMNR",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"BB: notizia generica; BMNR: notizia mista (fine degli acquisti di Ethereum)"
 2026-12-30 09:31,"SNDK ANT MSTR",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"spread sopra 0.5%"
 2026-12-30 09:31,"MSTU IBIT BITX SOXL TSLL BUG",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"ETF o ETF a leva esclusi"
+2026-12-30 10:00,RBRK,buy bracket limit (apertura) - primo tentativo,"ORB sopra il range (162.75)",6,163.00,158.11,167.89,,,,"cancellato non eseguito: il prezzo reale era già sopra 163",7684ecaf-4aec-4c8f-bd9b-f1fffc666785,"rimesso a 163.45 con target rialzato per R:R >= 1"
+2026-12-30 10:01,RBRK,buy bracket limit (apertura),"ORB sopra il massimo del range (162.75) e ancora sopra; settore cybersecurity in rialzo (attacco informatico in Wyoming, Wedbush positiva); time machine da 9:50 a 15:55: stop -3%, target 1R (pT 38%, pS 35%, E +0.79 $)",6,163.355,158.11,168.79,980.13,31.47,+0.027,eseguito a 163.355,42e7d66e-061b-4b97-a9e4-b10cd0830e59,"paper; risk PASS; autorizzazione generale (nessun yes inventato)"
+2026-12-30 10:00,BB,scartato,"time machine migliore (+1.71 $)",,,,,,,+0.056,non inviato,,"non più sopra il massimo del range (14.04-14.08 contro 14.08)"
+2026-12-30 10:00,S,scartato,"time machine +1.20 $",,,,,,,+0.060,non inviato,,"tornato sotto il massimo del range (39.56 < 39.64)"
+2026-12-30 10:00,"AKAM GEN PLTR IONQ ORCL",scartati,ORB,,,,,,,,non inviati,,"valore atteso sotto +0.30 $ o negativo"

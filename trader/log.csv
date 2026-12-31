@@ -133,3 +133,9 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-30 10:57,-,nessuna nuova entrata,"capitale libero ~20 $ (980 $ investiti su 1.000 $)",,,,,,,,,,
 2026-12-30 15:48,RBRK,chiusura 15:48,"né stop (160.62) né obiettivo (170.56) raggiunti; gambe cancellate, vendita a mercato",6,163.355,160.62,170.56,980.13,,,"venduto a 164.65: +7.77 $",3502001f-15de-46d2-bc71-d3d3b75271b3,paper
 2026-12-30 15:48,TOTALE,chiusura giornata,"prima candela: S non eseguito (0 $); RBRK +7.77",,,,,,,,"capitale 1030.97 → 1038.74 $ (+7.77 $; +38.74 $ da inizio)",,nessuna posizione aperta
+2026-12-31 09:32,-,nessuna scommessa (PRIMA CANDELA),"nessun titolo con tutte le condizioni (gap 2-15%, candela verde, spread <= 0.5%, notizia positiva come motivo)",,,,,,,,non inviato,,
+2026-12-31 09:32,FCX,scartato (PRIMA CANDELA),"gap +12.1%, candela verde (56.08 sopra apertura 55.69), spread 0.27%",,,,,,,,non inviato,,"nessuna notizia che spieghi il gap (solo articoli generici)"
+2026-12-31 09:32,BMNR,scartato (PRIMA CANDELA),"gap +6.9%, candela verde, spread 0.07%",,,,,,,,non inviato,,"nessuna notizia positiva nuova (ultima: titolo -63% dal massimo)"
+2026-12-31 09:32,MUZ,scartato (PRIMA CANDELA),gap apparente +7.5%,,,,,,,,non inviato,,"dati di ieri, nessuno scambio oggi: gap non reale"
+2026-12-31 09:32,"IBIT BITX MSTU SLV KORU",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"ETF o ETF a leva esclusi"
+2026-12-31 09:32,"MSTR UUUU",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"MSTR spread 8.7%; UUUU gap piccolo e volume quasi nullo"

@@ -139,3 +139,5 @@ data_ora_ny,titolo,azione,motivo,azioni,prezzo_entrata,stop_loss,take_profit,imp
 2026-12-31 09:32,MUZ,scartato (PRIMA CANDELA),gap apparente +7.5%,,,,,,,,non inviato,,"dati di ieri, nessuno scambio oggi: gap non reale"
 2026-12-31 09:32,"IBIT BITX MSTU SLV KORU",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"ETF o ETF a leva esclusi"
 2026-12-31 09:32,"MSTR UUUU",scartati (PRIMA CANDELA),gap,,,,,,,,non inviati,,"MSTR spread 8.7%; UUUU gap piccolo e volume quasi nullo"
+2026-12-31 09:57,CRWD,buy bracket limit (apertura),"ORB sopra il massimo del range (275.88) e ancora sopra (277.43); settore cybersecurity forte, nessuna notizia negativa; time machine da 9:50 a 15:55: stop -1.5%, target 1R (pT 52%, pS 47%, E +0.65 $)",3,277.73,273.63,281.97,833.19,12.30,+0.052,eseguito a 277.73,b1daf685-fd12-48a8-ab84-0d4125fac9c7,"paper; risk PASS; autorizzazione generale (nessun yes inventato)"
+2026-12-31 09:57,"FCX BMNR",scartati,"gap del mattino",,,,,,,,non inviati,,"time machine: valore atteso -0.04 $ e +0.02 $ (sotto +0.30 $)"
